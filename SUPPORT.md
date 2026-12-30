@@ -16,7 +16,7 @@ Welcome to the KinotiX Support Center! If you are experiencing issues with live 
 - **Cause**: MediaStore scanner pending status.
 - **Solution**: KinotiX saves wallpapers to `Pictures/KinotiX` via standard Android MediaStore API. Re-open Google Photos or your Gallery app.
 
-## 📬 Contact Support
-- **GitHub Issues**: [Open an Issue](https://github.com/Tanmoy/wallverse/issues)
+## Contact Support
+- **GitHub Issues**: [Open an Issue](https://github.com/Tcode-Motion/kinotix/issues)
 - **Email Support**: **kinotix.app@gmail.com**
-- **Documentation**: [Official Web Docs](https://tanmoy.github.io/wallverse/)
+- **Documentation**: [Official Website](https://tcode-motion.github.io/kinotix/)
